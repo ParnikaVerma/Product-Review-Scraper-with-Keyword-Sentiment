@@ -1,0 +1,17 @@
+I am a B.Tech CSE (AI) student writing a Python practical exam. Build a
+program for this task:
+
+- Parse a given reviews.html with BeautifulSoup. Each div.review has a
+  reviewer (b), date (i), text (p) and a data-stars attribute.
+- Lowercase and tokenise the text. Use set intersection with these sets:
+  positive = {great, excellent, fast, love, sturdy, worth},
+  negative = {poor, slow, broke, waste, bad, heats}.
+  score = |text & positive| - |text & negative|; label it
+  Positive / Negative / Neutral.
+- One review has no data-stars. Handle that with try-except.
+- Flag reviews whose label disagrees with the star rating.
+- Plot a seaborn countplot of labels and a stripplot of stars by label.
+- Use pandas for the data. Only use what a university Python course
+  covers: simple functions, no classes, no extra libraries.
+- Add short comments, use the data exactly as given, and print every
+  result so I can explain it in a viva.

@@ -1,0 +1,33 @@
+=== Scraped reviews ===
+reviewer       date  stars                                          text
+     Anu 2026-11-01    5.0     Great charger, fast and sturdy. Worth it!
+     Vik 2026-11-03    2.0          Cable broke in a week. Poor quality.
+     Sam 2026-11-04    4.0              Charges fast but heats a little.
+     Ira 2026-11-06    5.0 Slow charging, bad packaging, waste of money.
+     Raj 2026-11-07    NaN                  It works. Delivered on time.
+     Lee 2026-11-09    1.0           Love the design but it heats badly.
+
+=== Sentiment results ===
+reviewer  stars  score    label         check
+     Anu    5.0      4 Positive         Match
+     Vik    2.0     -2 Negative         Match
+     Sam    4.0      0  Neutral Mild mismatch
+     Ira    5.0     -3 Negative      Conflict
+     Raj    NaN      0  Neutral     No rating
+     Lee    1.0      0  Neutral Mild mismatch
+
+=== Label counts ===
+label
+Neutral     3
+Negative    2
+Positive    1
+
+=== Reviews where label and stars disagree ===
+reviewer  stars    label         check
+     Sam    4.0  Neutral Mild mismatch
+     Ira    5.0 Negative      Conflict
+     Lee    1.0  Neutral Mild mismatch
+
+=== Reviews with a missing rating ===
+reviewer                         text
+     Raj It works. Delivered on time.
